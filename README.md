@@ -1,4 +1,6 @@
-# UAE Automotive Market & Pricing Analysis
+# UAE CAR MARKET ANALYSIS
+
+![UAE Car Market PivotTable & Chart](PIVOT%20TABLE.png)
 
 ## 📌 Project Overview
 This data analytics project focuses on the end-to-end processing, cleaning, and multidimensional analysis of a real-world **UAE automotive market dataset** sourced from DriveArabia. The primary objective was to transform a high-volume, noisy raw CSV payload (`9.96 MB`) into an executive-ready business intelligence matrix using **Microsoft Excel**, **Power Query**, and **Microsoft Copilot AI**.
